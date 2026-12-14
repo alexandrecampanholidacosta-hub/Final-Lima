@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0d1a12"/>
+  <rect x="40" y="40" width="520" height="320" rx="16" fill="none" stroke="#B7FF00" stroke-width="3" opacity=".4"/>
+  <circle cx="300" cy="180" r="50" fill="none" stroke="#B7FF00" stroke-width="3"/>
+  <path d="M280 160h40v40h-40z" fill="#B7FF00" opacity=".3"/>
+  <text x="300" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#B7FF00">THEO LAB</text>
+  <text x="300" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#6a8a70">Componente</text>
+</svg>

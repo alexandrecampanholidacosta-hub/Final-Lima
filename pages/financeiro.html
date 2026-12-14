@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financeiro | THEO LAB</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html">
+            <img src="../assets/logo.png" alt="Logo THEO LAB">
+            <span>THEO <strong>LAB</strong></span>
+        </a>
+        <div class="usuario">
+            <span>Olá, equipe Theo Lab</span>
+            <a href="../index.html">Sair</a>
+        </div>
+    </header>
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="clientes.html">Clientes</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="estoque.html">Estoque</a>
+                <a class="ativo" href="financeiro.html">Financeiro</a>
+            </nav>
+        </aside>
+        <main class="conteudo">
+
+            <div class="titulo-pagina">
+                <div><h1>Financeiro</h1><p>Receitas e despesas da operação Theo Lab.</p></div>
+            </div>
+            <section class="grade-cards grade-tres">
+                <article class="card indicador verde"><span>Receitas</span><strong>R$ 24.890</strong><small>Entradas do mês</small></article>
+                <article class="card indicador vermelho"><span>Despesas</span><strong>R$ 9.420</strong><small>Saídas do mês</small></article>
+                <article class="card indicador azul"><span>Saldo</span><strong>R$ 15.470</strong><small>Resultado atual</small></article>
+            </section>
+            <section class="card tabela-card">
+                <div class="cabecalho-secao">
+                    <h2>Lançamentos</h2>
+                    <div class="acoes-linha">
+                        <select class="filtro">
+                            <option>Todos</option>
+                            <option>Receitas</option>
+                            <option>Despesas</option>
+                        </select>
+                        <button class="botao botao-principal" type="button">Novo lançamento</button>
+                    </div>
+                </div>
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead><tr><th>Data</th><th>Descrição</th><th>Categoria</th><th>Tipo</th><th>Valor</th></tr></thead>
+                        <tbody>
+                            <tr><td>02/12/2026</td><td>Venda placa-mãe + CPU</td><td>Componentes</td><td><span class="status ativo-status">Receita</span></td><td>R$ 798,00</td></tr>
+                            <tr><td>05/12/2026</td><td>Compra de SSDs</td><td>Estoque</td><td><span class="status inativo-status">Despesa</span></td><td>R$ 1.140,00</td></tr>
+                            <tr><td>08/12/2026</td><td>Serviço de montagem</td><td>Serviços</td><td><span class="status ativo-status">Receita</span></td><td>R$ 350,00</td></tr>
+                            <tr><td>10/12/2026</td><td>Energia do laboratório</td><td>Fixas</td><td><span class="status inativo-status">Despesa</span></td><td>R$ 480,00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>

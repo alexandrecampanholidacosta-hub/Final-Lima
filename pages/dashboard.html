@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | THEO LAB</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html">
+            <img src="../assets/logo.png" alt="Logo THEO LAB">
+            <span>THEO <strong>LAB</strong></span>
+        </a>
+        <div class="usuario">
+            <span>Olá, equipe Theo Lab</span>
+            <a href="../index.html">Sair</a>
+        </div>
+    </header>
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a class="ativo" href="dashboard.html">Dashboard</a>
+                <a href="clientes.html">Clientes</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+            </nav>
+        </aside>
+        <main class="conteudo">
+
+            <div class="titulo-pagina">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Resumo geral da Theo Lab — tecnologia, estoque e operação.</p>
+                </div>
+                <span class="data">Dezembro de 2026</span>
+            </div>
+
+            <section class="grade-cards">
+                <article class="card indicador azul">
+                    <span>Clientes</span>
+                    <strong>56</strong>
+                    <small>8 novos neste mês</small>
+                </article>
+                <article class="card indicador verde">
+                    <span>Receitas</span>
+                    <strong>R$ 24.890</strong>
+                    <small>Vendas de componentes</small>
+                </article>
+                <article class="card indicador laranja">
+                    <span>Produtos</span>
+                    <strong>128</strong>
+                    <small>7 com estoque baixo</small>
+                </article>
+                <article class="card indicador vermelho">
+                    <span>Despesas</span>
+                    <strong>R$ 9.420</strong>
+                    <small>Operação do mês</small>
+                </article>
+            </section>
+
+            <section class="grade-dashboard">
+                <article class="card painel">
+                    <h2>Vendas dos últimos meses</h2>
+                    <div class="grafico-barras" aria-label="Gráfico de vendas">
+                        <div class="barra-item"><div class="barra" style="height: 48%"></div><span>Jul</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 62%"></div><span>Ago</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 55%"></div><span>Set</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 78%"></div><span>Out</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 92%"></div><span>Nov</span></div>
+                    </div>
+                </article>
+                <article class="card painel">
+                    <h2>Avisos do sistema</h2>
+                    <ul class="lista-avisos">
+                        <li><span class="ponto vermelho-bg"></span>7 componentes com estoque baixo</li>
+                        <li><span class="ponto laranja-bg"></span>3 pedidos aguardando envio</li>
+                        <li><span class="ponto verde-bg"></span>Backup realizado com sucesso</li>
+                        <li><span class="ponto verde-bg"></span>Site THEO LAB online</li>
+                    </ul>
+                </article>
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>

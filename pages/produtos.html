@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | THEO LAB</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html">
+            <img src="../assets/logo.png" alt="Logo THEO LAB">
+            <span>THEO <strong>LAB</strong></span>
+        </a>
+        <div class="usuario">
+            <span>Olá, equipe Theo Lab</span>
+            <a href="../index.html">Sair</a>
+        </div>
+    </header>
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="clientes.html">Clientes</a>
+                <a class="ativo" href="produtos.html">Produtos</a>
+                <a href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+            </nav>
+        </aside>
+        <main class="conteudo">
+
+            <div class="titulo-pagina">
+                <div>
+                    <h1>Produtos</h1>
+                    <p>Componentes Theo Lab — escolha, informe a quantidade e adicione ao carrinho.</p>
+                </div>
+                <a class="botao botao-principal link-botao" href="#carrinho">Ver carrinho</a>
+            </div>
+            <section class="grade-produtos" aria-label="Lista de produtos">
+                
+                <article class="card produto-card">
+                    <img src="../assets/produto-placa-mae.jpg" alt="Placa-mãe B450">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Componentes</span>
+                        <h2>Placa-mãe B450</h2>
+                        <p>GIGABYTE B450M Gaming — Socket AM4, DDR4, para PCs eficientes.</p>
+                        <strong class="produto-preco">R$ 349,00</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="q1">Qtd</label>
+                            <input id="q1" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+                <article class="card produto-card">
+                    <img src="../assets/produto-ryzen.jpg" alt="Ryzen 5 5500">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Processadores</span>
+                        <h2>Ryzen 5 5500</h2>
+                        <p>AMD Ryzen 5 5500 — 6 núcleos, 12 threads, desempenho do dia a dia e jogos.</p>
+                        <strong class="produto-preco">R$ 449,00</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="q2">Qtd</label>
+                            <input id="q2" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+                <article class="card produto-card">
+                    <img src="../assets/produto-ram.jpg" alt="Memória 16GB DDR4">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Memória</span>
+                        <h2>Memória 16GB DDR4</h2>
+                        <p>Redragon DDR4 — desempenho estável para multitarefa e estudos.</p>
+                        <strong class="produto-preco">R$ 229,00</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="q3">Qtd</label>
+                            <input id="q3" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+                <article class="card produto-card">
+                    <img src="../assets/produto-ssd.jpg" alt="SSD 480GB">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Armazenamento</span>
+                        <h2>SSD 480GB</h2>
+                        <p>Hawking SSD SATA — leitura rápida para sistema e projetos.</p>
+                        <strong class="produto-preco">R$ 189,00</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="q4">Qtd</label>
+                            <input id="q4" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+                <article class="card produto-card">
+                    <img src="../assets/produto-fonte.jpg" alt="Fonte 500W">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Energia</span>
+                        <h2>Fonte 500W</h2>
+                        <p>BrazilPC 500W 80 Plus Bronze — eficiência e estabilidade.</p>
+                        <strong class="produto-preco">R$ 259,00</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="q5">Qtd</label>
+                            <input id="q5" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+                <article class="card produto-card">
+                    <img src="../assets/produto-gabinete.jpg" alt="Gabinete ATX">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Gabinetes</span>
+                        <h2>Gabinete ATX</h2>
+                        <p>Gabinete com painel de vidro e bom fluxo de ar para upgrades.</p>
+                        <strong class="produto-preco">R$ 199,00</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="q6">Qtd</label>
+                            <input id="q6" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+            </section>
+            <section id="carrinho" class="card carrinho-resumo">
+                <div>
+                    <h2>Resumo do carrinho</h2>
+                    <p>Adicione produtos acima. Total de exemplo para a atividade.</p>
+                </div>
+                <div class="carrinho-total">
+                    <span>Total de exemplo</span>
+                    <strong>R$ 0,00</strong>
+                    <button class="botao botao-principal" type="button">Finalizar compra</button>
+                </div>
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>
